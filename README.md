@@ -1,2 +1,95 @@
-# online-shoppers-analysis
-End-to-end SQL Server project analyzing online shopping behaviour, customer sessions, and purchase conversion.
+
+# Online Shopping Behaviour & Conversion Analysis
+
+## Project Overview
+
+This project analyzes online shopping sessions to understand visitor behaviour and purchase conversion patterns.
+
+The objective is to explore how users interact with an e-commerce website, identify factors associated with successful purchases, and generate data-driven business insights.
+
+## Dataset
+
+**Dataset:** Online Shoppers Purchasing Intention Dataset  
+**Source:** UCI Machine Learning Repository  
+**Original Records:** 12,330 sessions  
+**Features:** 18 columns  
+**Target Variable:** Revenue
+
+Revenue indicates whether a shopping session resulted in a purchase.
+
+## Tools & Technologies
+
+- SQL Server – Data storage, cleaning, transformation and analysis
+- Microsoft Excel – Data exploration and analysis
+- Python – Data analysis using Pandas, NumPy and visualization libraries
+- Power BI – Interactive dashboard and visualization
+
+## Project Workflow
+
+The project follows a Medallion Architecture:
+
+### 1. Bronze Layer – Raw Data
+
+- Created the Bronze table.
+- Loaded the original dataset into SQL Server.
+- Performed initial data exploration.
+- Checked missing values, duplicates and distinct values.
+
+### 2. Silver Layer – Cleaned Data
+
+- Converted raw columns into appropriate data types.
+- Removed duplicate records using ROW_NUMBER().
+- Used TRY_CONVERT() and TRIM() for data cleaning.
+- Performed data quality checks.
+- Retained 12,205 records after deduplication.
+
+### 3. Gold Layer – Business Analysis
+
+**Status: In Progress**
+
+- Business-focused analysis.
+- Aggregated data for reporting.
+- Preparation of analytical datasets.
+
+## Repository Structure
+
+```text
+online-shoppers-analysis/
+│
+├── scripts/
+│   ├── bronze/
+│   │   ├── ddl_bronze.sql
+│   │   ├── load_bronze.sql
+│   │   └── bronze_quality_checks.sql
+│   │
+│   ├── silver/
+│   │   ├── ddl_silver.sql
+│   │   ├── load_silver.sql
+│   │   └── silver_quality_checks.sql
+│   │
+│   └── gold/
+│
+└── README.md
+```
+
+## Project Status
+
+- [x] Bronze Layer
+- [x] Silver Layer
+- [ ] Gold Layer
+- [ ] Exploratory Data Analysis
+- [ ] Power BI Dashboard
+
+## Key Objectives
+
+- Understand visitor behaviour.
+- Analyze purchase conversion patterns.
+- Identify differences between visitor types.
+- Discover factors associated with purchasing decisions.
+- Generate actionable business recommendations.
+
+## Author
+
+Arushi Rana
+
+MCA Graduate | Aspiring Data Analyst
