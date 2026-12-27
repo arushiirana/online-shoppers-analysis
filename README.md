@@ -9,13 +9,23 @@ The objective is to explore how users interact with an e-commerce website, ident
 
 ## Dataset
 
-**Dataset:** Online Shoppers Purchasing Intention Dataset  
-**Source:** UCI Machine Learning Repository  
-**Original Records:** 12,330 sessions  
-**Features:** 18 columns  
-**Target Variable:** Revenue
+**Dataset Name:** Online Shoppers Purchasing Intention Dataset
 
-Revenue indicates whether a shopping session resulted in a purchase.
+**Source:** Official UCI Machine Learning Repository
+
+**Dataset ID:** 468
+
+[View Official Dataset](https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset)
+
+### Dataset Information
+
+- Total Records: 12,330 website sessions
+- Total Columns: 18 (17 input features + Revenue)
+- File Format: CSV
+- File Name: `online_shoppers_intention.csv`
+- Original File Size: Approximately 1 MB
+
+The dataset contains information about website visitor sessions and whether visitors completed a purchase.
 
 ## Tools & Technologies
 
