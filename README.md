@@ -55,11 +55,20 @@ The project follows a Medallion Architecture:
 
 ### 3. Gold Layer – Business Analysis
 
-**Status: In Progress**
+Created seven business-focused analytical views:
 
-- Business-focused analysis.
-- Aggregated data for reporting.
-- Preparation of analytical datasets.
+1. Overall Conversion Analysis
+2. Monthly Conversion Analysis
+3. Visitor Analysis
+4. Weekend Conversion Analysis
+5. Traffic Analysis
+6. Technology Analysis
+7. Engagement Analysis
+
+Additional activities:
+- Created reusable SQL views for business reporting.
+- Performed Gold layer data quality checks.
+- Validated analytical view outputs and row counts.
 
 ## Repository Structure
 
@@ -78,6 +87,12 @@ online-shoppers-analysis/
 │   │   └── silver_quality_checks.sql
 │   │
 │   └── gold/
+│       ├── gold_views.sql
+│       ├── gold_quality_checks.sql
+│       └── gold_analysis.sql
+│
+├── documentation/
+│   └── business_interpretation.md
 │
 └── README.md
 ```
@@ -86,7 +101,7 @@ online-shoppers-analysis/
 
 - [x] Bronze Layer
 - [x] Silver Layer
-- [ ] Gold Layer
+- [x] Gold Layer
 - [ ] Exploratory Data Analysis
 - [ ] Power BI Dashboard
 
