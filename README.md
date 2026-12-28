@@ -91,7 +91,7 @@ online-shoppers-analysis/
 │       ├── gold_quality_checks.sql
 │       └── gold_analysis.sql
 │
-├── documentation/
+├── analysis/
 │   └── business_interpretation.md
 │
 └── README.md
