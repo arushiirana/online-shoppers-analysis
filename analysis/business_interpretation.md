@@ -30,7 +30,7 @@ Further analysis could investigate visitor behaviour, product page engagement, a
 
 Analyze conversion rates across different visitor types to identify which visitor category has the lowest purchase conversion rate and requires further investigation.
 
-## Visitor Type Analysis
+## 2. Visitor Type Analysis
 
 ### Business Interpretation
 
