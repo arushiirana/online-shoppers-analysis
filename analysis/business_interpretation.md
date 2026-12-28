@@ -30,11 +30,17 @@ Further analysis could investigate visitor behaviour, product page engagement, a
 
 Analyze conversion rates across different visitor types to identify which visitor category has the lowest purchase conversion rate and requires further investigation.
 
+---
+
 ## 2. Visitor Type Analysis
+
+### Key Finding
+
+Returning visitors demonstrate higher product engagement, spending more time browsing and viewing more product-related pages. However, their purchase conversion rate remains lower than that of new visitors.
 
 ### Business Interpretation
 
-Returning visitors demonstrate higher product engagement, spending more time browsing and viewing more product-related pages. However, their purchase conversion rate remains lower than that of new visitors.
+Despite showing higher product engagement, returning visitors are less likely to complete a purchase compared to new visitors.
 
 Possible reasons could include product pricing, delivery concerns, payment difficulties, or product availability. Further investigation is required to identify the actual barriers preventing purchases.
 
