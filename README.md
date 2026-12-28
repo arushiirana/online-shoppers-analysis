@@ -77,9 +77,21 @@ online-shoppers-analysis/
 │
 ├── scripts/
 │   ├── init_database.sql
+│   │
 │   ├── bronze/
+│   │   ├── ddl_bronze.sql
+│   │   ├── load_bronze.sql
+│   │   └── bronze_quality_checks.sql
+│   │
 │   ├── silver/
+│   │   ├── ddl_silver.sql
+│   │   ├── load_silver.sql
+│   │   └── silver_quality_checks.sql
+│   │
 │   └── gold/
+│       ├── gold_views.sql
+│       ├── gold_quality_checks.sql
+│       └── gold_analysis.sql
 │
 ├── analysis/
 │   ├── business_interpretation.md
