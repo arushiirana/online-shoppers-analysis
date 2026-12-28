@@ -76,7 +76,7 @@ Additional activities:
 online-shoppers-analysis/
 │
 ├── scripts/
-├── init_database.sql
+│   ├── init_database.sql
 |   |
 │   ├── bronze/
 │   │   ├── ddl_bronze.sql
