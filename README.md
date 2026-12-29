@@ -122,6 +122,9 @@ online-shoppers-analysis/
 
 ## Author
 
-Arushi Rana
+**Arushi Rana**
 
 MCA Graduate | Aspiring Data Analyst
+
+- GitHub: [arushiirana](https://github.com/arushiirana)
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/arushi-rana-)
